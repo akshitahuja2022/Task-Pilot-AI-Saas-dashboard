@@ -5,7 +5,6 @@ import cookieParser from "cookie-parser";
 import dotenv from "dotenv";
 import connectDB from "./config/db";
 
-connectDB();
 dotenv.config();
 
 const app = express();
