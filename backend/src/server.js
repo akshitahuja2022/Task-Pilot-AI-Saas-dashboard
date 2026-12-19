@@ -4,7 +4,7 @@ import helmet from "helmet";
 import cookieParser from "cookie-parser";
 import dotenv from "dotenv";
 import connectDB from "./config/db.js";
-
+import authRouter from "./routes/auth.route.js";
 dotenv.config();
 
 const app = express();
@@ -17,11 +17,13 @@ app.use(
   cors({
     origin: process.env.CLIENT_URL || "http://localhost:3000",
     credentials: true,
-  })
+  }),
 );
 
 app.use(express.json());
 app.use(cookieParser());
+
+app.use("/api/auth", authRouter);
 
 app.get("/api/health", (_req, res) => {
   res.status(200).json({
