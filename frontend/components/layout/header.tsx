@@ -48,7 +48,7 @@ export function Header() {
                     variant="outline"
                     size="sm"
                     onClick={logout}
-                    className="h-9 gap-2 border-slate-200 text-slate-600 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900 focus-visible:ring-indigo-500"
+                    className="cursor-pointer h-9 gap-2 border-slate-200 text-slate-600 hover:border-slate-300 hover:bg-slate-50 hover:text-slate-900 focus-visible:ring-indigo-500"
                 >
                     <LogOut className="size-4" />
                     Logout
