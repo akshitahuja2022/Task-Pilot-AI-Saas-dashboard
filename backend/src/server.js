@@ -5,6 +5,10 @@ import cookieParser from "cookie-parser";
 import dotenv from "dotenv";
 import connectDB from "./config/db.js";
 import authRouter from "./routes/auth.route.js";
+import dashboardRoutes from "./routes/dashboard.routes.js";
+import projectRoutes from "./routes/project.routes.js";
+import taskRoutes from "./routes/task.routes.js";
+
 dotenv.config();
 
 const app = express();
@@ -24,6 +28,9 @@ app.use(express.json());
 app.use(cookieParser());
 
 app.use("/api/auth", authRouter);
+app.use("/api/dashboard", dashboardRoutes);
+app.use("/api/projects", projectRoutes);
+app.use("/api/tasks", taskRoutes);
 
 app.get("/api/health", (_req, res) => {
   res.status(200).json({
