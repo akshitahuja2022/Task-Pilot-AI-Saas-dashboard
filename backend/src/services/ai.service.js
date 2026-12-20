@@ -78,4 +78,5 @@ export const toHttpError = (err) => {
       message:
         "The AI model is very busy right now. Please try again in a few seconds.",
     };
+  return { status: 500, message: "AI service error" };
 };
