@@ -27,7 +27,7 @@ app.use(
 
 app.use(express.json());
 app.use(cookieParser());
-
+// add routes
 app.use("/api/auth", authRouter);
 app.use("/api/dashboard", dashboardRoutes);
 app.use("/api/projects", projectRoutes);
