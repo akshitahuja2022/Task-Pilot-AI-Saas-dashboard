@@ -11,9 +11,9 @@ The application consists of a React.js frontend and a Node.js/Express.js backend
 | Frontend Application | https://taskpilot-ai-livid-eight.vercel.app/ |
 | Backend API | https://task-pilot-ai-backend.onrender.com |
 | GitHub Repository | https://github.com/akshitahuja2022/Task-Pilot-AI-Saas-dashboard |
-| UI/UX design | [docs/DESIGN.md](docs/DESIGN.md), Figma: TODO |
+| UI/UX design | https://www.figma.com/design/YWrzbeYq8mm6YgYAsQveYL/TaskPilot-AI-%E2%80%93-UI-UX-Design?node-id=1-3&t=lwKhVW990e71Q4C4-1|
 | Testing report | [docs/TESTING.md](docs/TESTING.md) |
-| AI development notes | [docs/AI_DEVELOPMENT.md](docs/AI_DEVELOPMENT.md) |
+| AI Development Documentation | [docs/AI-Assisted Development Documentation](docs/AI-ASSISTED_DEVELOPMENT_DOCUMENTATION.md) |
 
 ## 🎯 Project Objectives
 
