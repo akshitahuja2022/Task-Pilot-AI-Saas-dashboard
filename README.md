@@ -13,7 +13,7 @@ The application consists of a React.js frontend and a Node.js/Express.js backend
 | GitHub Repository | https://github.com/akshitahuja2022/Task-Pilot-AI-Saas-dashboard |
 | UI/UX design | https://www.figma.com/design/YWrzbeYq8mm6YgYAsQveYL/TaskPilot-AI-%E2%80%93-UI-UX-Design?node-id=1-3&t=lwKhVW990e71Q4C4-1|
 | Testing report | [docs/TESTING.md](docs/TESTING.md) |
-| AI Development Documentation | [AI-Assisted Development Documentation](docs/AI-ASSISTED_DEVELOPMENT_DOCUMENTATION.md) |
+| AI Development Documentation | [docs/AI-Assisted Development Documentation](docs/AI-ASSISTED_DEVELOPMENT_DOCUMENTATION.md) |
 
 ## 🎯 Project Objectives
 
